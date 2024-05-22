@@ -4,7 +4,7 @@ cloud:
       access-key: ***REMOVED***
       secret-key: ***REMOVED***
     region:
-      static: us-east-2
+      static: us-east-1
     stack:
       auto: false
 
@@ -22,3 +22,4 @@ spring:
 
 server:
   port: 8080
+  
