@@ -14,7 +14,7 @@ import java.util.Map;
 public class PaymentController {
 
     public PaymentController() {
-        Stripe.apiKey = "***REMOVED***";
+        Stripe.apiKey = "";
     }
 
     @PostMapping("/create-checkout-session")
